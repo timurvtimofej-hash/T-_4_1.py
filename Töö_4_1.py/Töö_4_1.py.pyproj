@@ -11,6 +11,7 @@
     <OutputPath>.</OutputPath>
     <Name>Töö_4_1.py</Name>
     <RootNamespace>Töö_4_1.py</RootNamespace>
+    <IsWindowsApplication>False</IsWindowsApplication>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
     <DebugSymbols>true</DebugSymbols>
@@ -21,6 +22,8 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="minu_Oma_moodul.py" />
+    <Compile Include="module1.py" />
     <Compile Include="Töö_4_1.py.py" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
